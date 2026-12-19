@@ -1,0 +1,91 @@
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(/schriften/instrument-sans.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:300 400;font-display:swap;src:url(/schriften/newsreader.woff2) format('woff2')}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#FFFFFF}
+img{display:block;max-width:100%}
+a{color:#5B365E}a:hover{color:#5B365E}
+h1,h2,h3,p,figure,blockquote{margin:0}
+
+/* Rahmen */
+.seite{container-type:inline-size;width:100%;background:#FFFFFF;color:#2B2130;font-family:'Instrument Sans','Helvetica Neue',Arial,sans-serif;font-size:18px;line-height:1.6}
+.p{padding-left:96px;padding-right:96px}
+.sec{padding-top:144px;padding-bottom:144px}
+.skip{position:absolute;left:-9999px;top:8px;background:#5B365E;color:#FFFFFF;padding:12px 20px;z-index:10}.skip:focus{left:8px}
+
+/* Schrift */
+.serif{font-family:Newsreader,Georgia,serif;font-weight:300;color:#5B365E}
+.hl{font-size:5cqi;line-height:1.04;letter-spacing:-0.022em}
+.h2{font-size:56px;line-height:1.1;letter-spacing:-0.015em}
+.t3{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:28px;line-height:1.25;letter-spacing:-0.005em;color:#5B365E}
+.lead{font-size:20px;line-height:1.55}
+
+/* Navigation */
+.nav{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}
+.marke{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:24px;line-height:1.2;text-decoration:none;margin-right:auto;padding:8px 0}
+.nav .n{color:#2B2130;font-size:16px;padding:10px 0}
+.n{text-decoration:none;background:linear-gradient(#E6C15C,#E6C15C) left bottom/0 1px no-repeat;transition:background-size .35s ease}.n:hover,.n[aria-current="page"]{background-size:100% 1px}
+
+/* Knöpfe und Links */
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:64px;padding:0 40px;border:0;font-family:inherit;font-weight:500;font-size:20px;line-height:1.2;text-decoration:none;cursor:pointer}
+.b1{background-color:#5B365E;color:#FFFFFF;transition:background-color .25s ease}.b1:hover{background-color:#432546;color:#FFFFFF}
+.b2{background-color:#FFFFFF;color:#5B365E;transition:background-color .25s ease}.b2:hover{background-color:#CBBEC8;color:#5B365E}
+.u{font-weight:500;font-size:19px;padding:14px 0;text-decoration:underline;text-decoration-color:#CBBEC8;text-decoration-thickness:1px;text-underline-offset:7px;transition:text-decoration-color .25s ease}.u:hover{text-decoration-color:#E6C15C}
+.aktionen{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center}
+a:focus-visible,button:focus-visible{outline:2px solid #5B365E;outline-offset:4px}
+#kontakt a:focus-visible{outline-color:#FFFFFF}
+
+/* Bewegung */
+@keyframes auf{from{opacity:0;transform:translateY(18px)}}@keyframes bild{from{opacity:0;transform:scale(1.04)}}
+.a1{animation:auf .9s cubic-bezier(.2,.7,.2,1) both}.a2{animation:auf .9s .12s cubic-bezier(.2,.7,.2,1) both}.a3{animation:auf .9s .24s cubic-bezier(.2,.7,.2,1) both}.ab{animation:bild 1.4s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){.a1,.a2,.a3,.ab{animation:none}}
+
+/* Einstieg */
+.kopf{display:flex;flex-wrap:wrap;align-items:stretch}
+.kopf-text{flex:57 1 340px;min-width:0;display:flex;flex-direction:column;padding-top:28px;padding-right:64px}
+.ht{margin:auto 0;padding:72px 0 112px;display:flex;flex-direction:column;gap:32px}
+.hp{flex:43 1 340px;min-height:900px;position:relative;overflow:hidden;background:#2B2130}
+.hp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* Raster */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(500px,100%),1fr));gap:72px 48px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:56px 48px}
+.abschnitt{display:flex;flex-direction:column;gap:56px}
+
+/* Projekte */
+.wk{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:#2B2130}
+.wk .bildflaeche{width:100%;aspect-ratio:4/3;margin-bottom:16px;overflow:hidden;background:#EAEAEA}
+.wk .bildflaeche img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+a.wk:hover .bildflaeche img{transform:scale(1.025)}
+a.wk:hover .t3{text-decoration:underline;text-decoration-color:#E6C15C;text-decoration-thickness:1px;text-underline-offset:6px}
+
+/* Stimmen */
+.stimme{display:flex;flex-direction:column;gap:24px}
+.stimme blockquote{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:25px;line-height:1.42;color:#5B365E;text-wrap:pretty}
+.stimme figcaption{font-size:16px}
+
+/* Leistungen */
+.leistungen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:0 48px}
+.leistung{border-top:1px solid #CBBEC8;padding:24px 0 40px;display:flex;flex-direction:column;gap:8px}
+
+/* Über mich */
+.ueber{background:#EAEAEA;display:flex;flex-wrap:wrap}
+.ueber .hp{background:#EAEAEA}
+.ueber-text{flex:57 1 340px;min-width:0;padding-top:104px;padding-bottom:104px;display:flex;flex-direction:column;justify-content:center;gap:28px}
+.ueber-text p{max-width:560px;text-wrap:pretty}
+.ueber-text .lead-serif{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:28px;line-height:1.38;color:#5B365E}
+
+/* Kontakt, Rechtliches, Fuss */
+.kontakt{background:#5B365E;color:#FFFFFF;display:flex;flex-direction:column;gap:28px;align-items:flex-start}
+.kontakt .h2{color:#FFFFFF}
+.recht{padding-top:88px;padding-bottom:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:40px 48px}
+.recht h3{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:24px;color:#5B365E;margin:0 0 8px}
+.recht p{max-width:640px;font-size:16px}
+.fuss{padding-top:32px;padding-bottom:32px;display:flex;flex-wrap:wrap;gap:8px 32px;font-size:16px}
+.fuss span{margin-right:auto}
+.fuss .n{color:#2B2130}
+
+@container (max-width:1240px){.nl{display:none!important}}
+@container (max-width:1000px){.p{padding-left:48px;padding-right:48px}.h2{font-size:48px}}
+@container (max-width:760px){.p{padding-left:24px;padding-right:24px}.kopf-text{padding-right:24px}.hl{font-size:44px}.h2{font-size:38px}.sec{padding-top:88px;padding-bottom:88px}.ht{padding-top:56px;padding-bottom:56px}.hp{height:480px;min-height:0}.ueber-text{padding-top:64px;padding-bottom:64px}.b{padding:0 32px}.nav{column-gap:18px}.marke{font-size:21px}}
